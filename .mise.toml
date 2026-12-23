@@ -1,5 +1,5 @@
 [tools]
-"aqua:casey/just" = "1.59.0"
+"aqua:casey/just" = "1.60.0"
 "aqua:evilmartians/lefthook" = "2.3.3"
 "aqua:getzola/zola" = "0.23.6"
 "aqua:gitleaks/gitleaks" = "8.30.1"
